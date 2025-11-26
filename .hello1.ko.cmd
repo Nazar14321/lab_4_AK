@@ -1,0 +1,1 @@
+cmd_/home/ubundu/Desktop/AK_Proc/lab5/Nazar/hello1.ko := arm-linux-gnueabihf-ld -r -EL -z noexecstack --no-warn-rwx-segments -T ./scripts/module-common.lds -T ./arch/arm/kernel/module.lds  --build-id  -o /home/ubundu/Desktop/AK_Proc/lab5/Nazar/hello1.ko /home/ubundu/Desktop/AK_Proc/lab5/Nazar/hello1.o /home/ubundu/Desktop/AK_Proc/lab5/Nazar/hello1.mod.o ;  true
